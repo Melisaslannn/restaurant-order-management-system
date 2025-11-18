@@ -1,0 +1,17 @@
+1,10,Manti,01.04.2025,Completed,200
+1,10,Hamburger,01.04.2025,Completed,350
+1,10,Ayran,01.04.2025,Completed,50
+1,10,Water,01.04.2025,Completed,20
+1,10,Mineral Water,01.04.2025,Canceled,20
+2,11,Pizza,01.04.2025,Completed,350
+2,11,Orange Juice,01.04.2025,Completed,100
+2,11,Lemonade,01.04.2025,Canceled,100
+2,11,Chicken Salad,01.04.2025,Completed,350
+3,12,Schnitzel,01.05.2025,Completed,400
+3,12,Meetballs,01.05.2025,Completed,350
+4,10,Lemonade,01.05.2025,Completed,100
+4,10,Orange Juice,01.05.2025,Completed,100
+5,11,Hamburger,02.05.2025,Loading,100
+5,11,Pizza,2.05.2025,Loading,100
+5,11,Pesto Pasta,02.05.2025,Loading,100
+12,14,Pizza,22,Loading,134
