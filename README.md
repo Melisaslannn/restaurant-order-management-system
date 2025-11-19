@@ -24,9 +24,6 @@ The system supports full restaurant order management operations.
 * Automatically saves all changes back to the file when exiting.
 * Uses `fprintf`, `fgets`, and `strtok` for parsing and writing.
 
-## Requirements
-* **C Compiler:** GCC or Clang  
-* Basic understanding of CLI programs
 
 ## Future Plans (To-Do)
 * [ ] **ID Validation:** Prevent duplicate IDs during new order creation.
