@@ -1,4 +1,4 @@
-# 🍽️ Restaurant Order Management System (C)
+# Restaurant Order Management System (C)
 
 A C-based Command Line Interface (CLI) application that simulates a restaurant order management system.  
 This project demonstrates structured programming, file I/O operations, recursion, and dynamic data manipulation using arrays and structs.
